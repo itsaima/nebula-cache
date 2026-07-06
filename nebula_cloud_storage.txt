@@ -1,0 +1,150 @@
+Java:A high-level object-oriented language
+Cloud:Remote storage accessible via the internet.
+Algorithm:A process or set of rules to be followed.
+Hashing:A technique to uniquely identify a specific object from a group of similar objects.
+Array:A collection of items stored at contiguous memory locations.
+BinarySearch:An efficient algorithm for finding an item from a sorted list of items.
+Stack:A linear data structure which follows the LIFO (Last In First Out) order.
+Queue:A linear data structure which follows the FIFO (First In First Out) order.
+Complexity:The amount of resources required by an algorithm to run.
+Node:A basic unit of a data structure, such as a linked list or tree
+Latency:The time delay experienced in a system during data communication.
+Throughput:The amount of data processed by a system in a given amount of time.
+Pointer:A variable that stores the memory address of another variable.
+Collision:When two different keys result in the same hash value in a HashMap.
+Heap:A specialized tree-based data structure used for priority queues.
+AbstractDataType:A mathematical model for data types where the behavior is defined by a set of values and operations.
+DynamicProgramming:An algorithmic technique for solving problems by breaking them into simpler subproblems.
+Scalability:The capacity of a system to handle a growing amount of work.
+Optimization:The process of making a system or design as effective or functional as possible.
+Mars:The Red Planet, fourth from the Sun in our solar system.
+Ozone:A layer in Earth's atmosphere that protects us from UV rays.
+Python:A versatile snake and also a famous programming language.
+Everest:The highest mountain peak in the world, located in the Himalayas.
+Photosynthesis:The process by which green plants make their own food.
+Cricket:A popular sport played with a bat and ball, loved in Pakistan.
+Telescope:An instrument used to see distant objects in space clearly.
+Internet:A global network connecting millions of computers worldwide.
+Gravity:The force that pulls objects toward the center of the earth
+Newton:The scientist who formulated the laws of motion and gravity.
+DNA:The molecule that carries genetic instructions for all living things.
+Amazon:The world largest tropical rainforest, located in South America.
+Bitcoin:A decentralized digital currency without a central bank.
+Software:A set of instructions that tells a computer how to perform tasks.
+Hardware:The physical components of a computer system like CPU and RAM.
+GlobalWarming:The long-term heating of Earth's climate system due to human activities.
+Diamond:The hardest natural substance found on Earth, made of carbon.
+Robotics:The branch of technology that deals with the design and operation of robots.
+Pyramids:Ancient masonry structures located in Egypt, built as royal tombs.
+Library:A place where books and other materials are kept for reading.
+Galaxy:A huge system of billions of stars, gas, and dust held by gravity.
+Microscope:An instrument used to see objects that are too small for the naked eye.
+Compass:A tool used for navigation that shows the cardinal directions.
+Bluetooth:A wireless technology for exchanging data over short distances.
+Architecture:The art or practice of designing and constructing buildings.
+Nutrition:The process of providing or obtaining the food necessary for health.
+Aviation:The design, development, and operation of aircraft.
+Language:A system of communication used by a particular country or community.
+Philosophy:The study of the fundamental nature of knowledge and reality.
+Jupiter:The largest planet in our solar system, known for its Great Red Spot.
+Einstein:The physicist who developed the theory of relativity.
+Shakespeare:The famous English playwright who wrote Romeo and Juliet.
+Titanic:The famous passenger liner that sank in 1912.
+Photosynthesis:The process by which plants convert sunlight into energy.
+Nile:The longest river in the world, located in Africa.
+Paris:The capital city of France, known for the Eiffel Tower.
+Antarctica:The coldest, driest, and windiest continent on Earth.
+Smartphone:A portable device that combines mobile phone and computer functions.
+Himalayas:The highest mountain range in the world.
+Volcano:An opening in the earth's crust through which lava and gas escape.
+Rainbow:A meteorological phenomenon caused by reflection in water droplets.
+Satellite:An object that orbits a planet or star to collect information.
+Archaeology:The study of human history through the excavation of sites.
+Tsunami:A series of enormous waves created by underwater disturbances.
+Nutrition:The study of nutrients in food and how the body uses them.
+Ocean:The vast body of salt water that covers most of the Earth.
+Electricity:A form of energy resulting from the existence of charged particles.
+Microchip:A tiny electronic circuit used in computers and other devices.
+Vaccination:A treatment that helps the body's immune system fight diseases.
+Democracy:A system of government by the whole population through representatives.
+Economics:The branch of knowledge concerned with the production and consumption of wealth.
+Biology:The natural science that studies life and living organisms.
+Physics:The branch of science concerned with the nature and properties of matter and energy.
+History:The study of past events, particularly in human affairs.
+TajMahal:A beautiful white marble mausoleum in India built by Shah Jahan.
+GreatWall:An ancient series of walls and fortifications located in China.
+Oxygen:A life-sustaining gas that makes up about 21 percent of Earth atmosphere.
+Zodiac:A circle of twelve constellations used in astrology.
+Mercury:The smallest planet in our solar system and closest to the Sun.
+Sahara:The world largest hot desert, covering much of North Africa.
+Cactus:A type of plant that is adapted to survive in hot, dry deserts.
+Submarine:A watercraft capable of independent operation underwater.
+Glacier:A slowly moving mass or river of ice formed by snow accumulation.
+Keyboard:An input device used to enter characters and functions into a computer.
+Mammal:A warm-blooded vertebrate animal that has hair or fur and secretes milk.
+Eclipse:An astronomical event where one celestial body moves into the shadow of another.
+Kilogram:The base unit of mass in the International System of Units.
+Panda:A large bear-like mammal with black and white markings, native to China.
+Laser:A device that generates an intense beam of single-colored light.
+Monsoon:A seasonal prevailing wind that brings heavy rain to South Asia.
+Vitamin:An organic compound essential in small amounts for healthy growth.
+Telescope:An optical instrument for making distant objects appear larger and nearer.
+Fossil:The remains or impression of a prehistoric organism preserved in rock.
+Chemistry:The branch of science that deals with the properties of substances.
+Geography:The study of the physical features of the earth and its atmosphere.
+Rectangle:A plane figure with four straight sides and four right angles.
+Piano:A large keyboard musical instrument with metal strings.
+Forest:A large area covered chiefly with trees and undergrowth.
+Honey:A sweet, sticky yellowish-brown fluid made by bees from nectar.
+Coffee:A popular caffeinated drink made from roasted coffee beans.
+School:An institution for educating children and students.
+Bicycle:A vehicle with two wheels that you pedal to move.
+Umbrella:A folding canopy used for protection against rain or sun.
+Traffic:The vehicles moving on a road or public highway.
+Medicine:A substance used for treating or preventing disease.
+Furniture:Objects such as tables and chairs used in a house or office.
+Kitchen:A room or area where food is prepared and cooked.
+Mirror:A surface that reflects a clear image of objects.
+Doctor:A person qualified to treat people who are ill.
+Market:A place where people gather to buy and sell goods.
+Exercise:Physical activity that is done to stay healthy and strong.
+Friend:A person whom one knows and has a bond of mutual affection with.
+Calendar:A chart showing the days, weeks, and months of a particular year.
+Watch:A small clock worn on a person's wrist.
+Battery:A device that stores chemical energy and converts it to electricity.
+Bridge:A structure built to span a physical obstacle like a river or road.
+Cloud:A visible mass of water vapor floating in the atmosphere.
+Money:A medium of exchange in the form of coins and banknotes.
+Travel:The act of going from one place to another, typically far away.
+Health:The state of being free from illness or injury.
+Weather:The state of the atmosphere at a place and time.
+Holiday:A day of festivity or recreation when no work is done.
+Shopping:The action of buying goods from stores.
+Recipe:A set of instructions for preparing a particular dish of food.
+Soap:A substance used with water for washing and cleaning.
+Pillow:A rectangular cloth bag filled with soft material for resting the head.
+Candle:A cylinder of wax with a central wick that is lit to produce light.
+TrafficLight:A set of colored lights that controls the flow of vehicles at junctions.
+Backpack:A bag with shoulder straps that allow it to be carried on someone back.
+Flashlight:A small portable electric light powered by batteries.
+Newspaper:A daily publication containing news, articles, and advertisements.
+Hammer:A tool with a heavy metal head used for breaking things or driving nails.
+Compass:An instrument containing a magnetized pointer which shows the direction of magnetic north.
+Gloves:A garment covering the whole hand with separate sheaths for each finger.
+Stove:An apparatus for cooking or heating that operates by burning fuel or using electricity.
+Wallet:A small, flat case that can be used to carry personal items like cash and cards.
+Ladder:A structure with steps for climbing up and down.
+Helmet:A hard hat worn to protect the head from injuries.
+Key:A small piece of shaped metal used to operate a lock.
+Socks:A garment for the foot and lower part of the leg.
+Towel:A piece of absorbent cloth used for drying or wiping.
+Bottle:A container with a narrow neck, used for storing liquids.
+Spoon:An implement consisting of a small, shallow bowl on a handle, used for eating.
+Chair:A separate seat for one person, typically with a back and four legs.
+Clock:A device used to measure and indicate time.
+Pencil:An instrument for writing or drawing, consisting of a thin stick of graphite.
+Window:An opening in a wall that allows light and air to enter.
+Blanket:A large piece of woolen or similar material used as a bed covering.
+Toothbrush:A small brush used for cleaning the teeth.
+Toothpaste:A thick substance used with a brush to clean your teeth.
+Passport:An official document issued by a government for international travel.
